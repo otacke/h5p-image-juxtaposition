@@ -136,7 +136,7 @@ class ImageJuxtaposition extends H5P.Question {
     ) {
       const message = document.createElement('div');
       message.classList.add('h5p-image-juxtaposition-missing-images');
-      message.innerHTML = 'I really need two background images :)';
+      message.innerText = 'I really need two background images :)';
       container.appendChild(message);
       this.spinner.hide();
     }
